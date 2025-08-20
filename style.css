@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.wprk-area{
+    height: 100vh;
+    width: 100vw;
+    overflow-x: hidden;
+}
+
+.head{
+    /* border: 1px solid red; */
+    background-color: #3f78b0;
+    height: 10vh;
+    width: 100%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.body{
+    /* border: 1px solid red; */
+    height: 85vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    
+
+}
+
+.boxdesign{
+    border: 1px solid rgb(0, 0, 0);
+    background-color: #3f78b0;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+    border-radius: 1rem;
+    width: 75%;
+    height: 75%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+.textbox{
+    /* border: 1px solid rgb(255, 255, 255); */
+    width: 100%;
+    height: 66%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.textinput{
+    width: 90%;
+    height: 80%;
+    border-radius: .5rem;
+    padding: .5rem;
+}
+
+
+
+.textvoice{
+    /* border: 1px solid rgb(62, 226, 106); */
+    width: 100%;
+    height: 10%;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.voiceoption{
+    width: 80%;
+    height: 70%;
+    border-radius: .5rem; 
+    padding: .25rem;
+    font-size: 18px;
+    color: rgb(71, 71, 71);
+}
+
+.buttons{
+    /* border: 1px solid red;  */
+    width: 100%;
+    height: 12%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+.btn{
+    background-color: #203f5d;
+    border-radius: .5rem;
+    width: 35%;
+    height: 80%;
+    color: white;
+}
+.btn:hover{
+    background-color: #57a6f5;
+}
+
+.resultbox{
+    /* border: 1px solid red; */
+    width: 100%;
+    height: 12%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    color: white;
+    font-size: 20px;
+    display: none;
+    
+}
+#resultname{
+    width: 35%;
+    height: 60%;
+    border-radius: .5rem; 
+    padding: .25rem;
+    font-size: 18px;
+    color: rgb(71, 71, 71);
+}
+
+
+
+/* .dishead{
+    color: rgb(0, 0, 0);
+    text-align: center;
+
+}
+.discription{
+    color: rgb(95, 95, 95);
+    text-align: center;
+} */
+
+.foot{
+    /* border: 1px solid red; */
+    background-color: #3f78b0;
+    height: 5vh;
+    width: 100%;  
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+
+
+@media(max-width: 600px){
+
+.head{
+    font-size: 12px;
+}
+
+.boxdesign{
+    width: 75%;
+}
+
+/* .dishead{
+    font-size: 15px;
+
+}
+.discription{
+    font-size: 12px;
+} */
+
+.foot{
+    font-size: 12px;
+    text-align: center;
+}
+
+}
